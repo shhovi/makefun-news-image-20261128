@@ -1,8 +1,8 @@
 # Sum up 28 November's world news in one image
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-2563eb)](https://make.fun/bounty/news-image-20261128)
-[![make.fun platform](https://img.shields.io/badge/make.fun-platform-111827)](https://make.fun)
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-16a34a)](https://make.fun/bounty/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/shhovi/makefun-news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/shhovi/makefun-news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 This repository contains an entry for the make.fun bounty
 [Sum up 28 November's world news in one image](https://make.fun/bounty/news-image-20261128)
