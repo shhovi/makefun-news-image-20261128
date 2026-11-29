@@ -1,19 +1,45 @@
-# makefun-news-image-20261128
+# Sum up 28 November's world news in one image
 
-[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![rank](https://make.fun/badge/news-image-20261128/shhovi/makefun-news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![reward](https://make.fun/badge/news-image-20261128/shhovi/makefun-news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-2563eb)](https://make.fun/bounty/news-image-20261128)
+[![make.fun platform](https://img.shields.io/badge/make.fun-platform-111827)](https://make.fun)
+[![make.fun entry](https://img.shields.io/badge/make.fun-entry-16a34a)](https://make.fun/bounty/news-image-20261128)
 
-A 1024×1024 poster summing up Saturday 28 November 2026: Russia saying its air defences downed a near-record 1,246 Ukrainian drones overnight while Ukraine counted 162 Russian drones and at least 10 people were killed, an explosives-depot blast beside a school in Asadabad, Kunar, that officials said killed 10 and wounded 110, Taiwan's split local-election verdict with the KMT holding Taipei and the DPP flipping Taichung, an Israeli drone strike killing two MSF watchmen at a Gaza City clinic, and Victoria's Coalition ending 12 years of Labor rule with Jess Wilson set to become premier. `draw_image.py` (Pillow) renders `entry.png`; `main.ts` validates and copies it to the output directory.
+This repository contains an entry for the make.fun bounty
+[Sum up 28 November's world news in one image](https://make.fun/bounty/news-image-20261128)
+on [make.fun](https://make.fun).
 
-## Run it
+The entry is a single 1024x1024 PNG poster summarizing five world-news stories
+from Saturday, 28 November 2026: Ukraine-Russia drone attacks, a fatal blast
+beside a school in Afghanistan, Taiwan local election results, two MSF guards
+killed in Gaza, and Victoria's state election in Australia.
 
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+## Files
+
+- `draw_image.py` draws the poster programmatically with Pillow.
+- `entry.png` is the generated poster committed with the entry.
+- `main.ts` validates the PNG size and dimensions, then copies it to the
+  output directory.
+
+## Run
+
+Generate the poster:
+
+```bash
+python3 draw_image.py
 ```
 
-To redraw the poster from source instead: `python3 draw_image.py` (needs Pillow), then run the command above.
+Run the entrypoint:
 
----
+```bash
+mkdir -p out
+MAKEFUN_OUTPUT_DIR=out node main.ts
+```
 
-<sub>Entered on [make.fun](https://make.fun/?ref=kjey9p15&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
+The output is written to `out/entry.png`. The image is 1024x1024 pixels and
+below the 1 MiB limit. The entrypoint uses only the Node standard library,
+needs no network access, and copies the committed PNG byte for byte, so
+repeated runs produce identical output.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
